@@ -1,4 +1,3 @@
-
 blink1-tool command-line API
 ============================
 
