@@ -1,4 +1,8 @@
 
+blink(1) and Raspberry Pi work great together
+
+![blink(1) and raspi](http://farm9.staticflickr.com/8065/8245679238_2c2b708427.jpg)
+
 
 Building the command-line tool from source
 ------------------------------------------
@@ -7,4 +11,3 @@ Building the command-line tool from source
     $ cd blink1/commandline
     $ make
     $ sudo ./blink1-tool --on  
-
