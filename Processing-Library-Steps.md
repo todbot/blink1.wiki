@@ -12,7 +12,7 @@ Steps for Windows 7:
 5. Place all 4 files into that directory.  Make sure to restart Processing!
 
 Test Step: Open the simple PDE from here:  https://github.com/todbot/blink1/blob/master/processing/Blink1ColorOrgan/Blink1ColorOrgan.pde  
-Copy and paste the code into your Processing library and press run.  If it finds the library you should see "uh oh, no Blink1 device found" in the console.
+Copy and paste the code into your blank Processing sketch and press run.  If it finds the library you should see "uh oh, no Blink1 device found" in the console.
 
 Possible Error message:
 "UnsatisfiedLinkError: no Blink1 in java.library.path" - You don't have all the files in the right place or the folder names were typed incorrectly.  Technically I was able to run it with just Blink1.dll and blink1.jar, but I added in all 4 files.
