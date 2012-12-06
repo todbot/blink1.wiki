@@ -4,5 +4,5 @@ Available pages:
 
 * [[Command-line tool "blink1-tool"]]
 * [[Raspberry Pi and blink(1)]]
-
+* [[Using blink(1) as a programmable nightlight]]
 
