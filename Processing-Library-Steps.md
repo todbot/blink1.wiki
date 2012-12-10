@@ -19,6 +19,9 @@ Possible Error message:
 
 "The package "blink1" does not exist.  You might be missing a library."  You may have tried to use "import blink1.*;" in your processing sketch instead of "import thingm.blink1.*;"
 
+"UnsatisfiedLinkError C:\...\libraries\Blink1\library\Blink1.dll Can't load IA 32-bit.dll on a AMD 64 bit platform." - This error can occur using 64 bit versions of processing.  Please install a 32 bit version of Processing.
+
+
 Need more help loading a library into Process?  Try some other options from here:
 http://wiki.processing.org/w/How_to_Install_a_Contributed_Library
 
