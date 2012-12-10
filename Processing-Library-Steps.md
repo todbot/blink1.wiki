@@ -14,12 +14,13 @@ Steps for Windows 7:
 Test Step: Open the simple PDE from here:  https://github.com/todbot/blink1/blob/master/processing/Blink1ColorOrgan/Blink1ColorOrgan.pde  
 Copy and paste the code into your blank Processing sketch and press run.  If it finds the library you should see "uh oh, no Blink1 device found" in the console.
 
-Possible Error message:
-"UnsatisfiedLinkError: no Blink1 in java.library.path" - You don't have all the files in the right place or the folder names were typed incorrectly.  Technically I was able to run it with just Blink1.dll and blink1.jar, but I added in all 4 files.
+**Possible Error messages:**
 
-"The package "blink1" does not exist.  You might be missing a library."  You may have tried to use "import blink1.*;" in your processing sketch instead of "import thingm.blink1.*;"
+_"UnsatisfiedLinkError: no Blink1 in java.library.path"_ - You don't have all the files in the right place or the folder names were typed incorrectly.  Technically I was able to run it with just Blink1.dll and blink1.jar, but I added in all 4 files.
 
-"UnsatisfiedLinkError C:\...\libraries\Blink1\library\Blink1.dll Can't load IA 32-bit.dll on a AMD 64 bit platform." - This error can occur using 64 bit versions of processing.  Please install a 32 bit version of Processing.
+_"The package "blink1" does not exist.  You might be missing a library."_  You may have tried to use "import blink1.*;" in your processing sketch instead of "import thingm.blink1.*;"
+
+_"UnsatisfiedLinkError C:\...\libraries\Blink1\library\Blink1.dll Can't load IA 32-bit.dll on a AMD 64 bit platform."_ - This error can occur using 64 bit versions of processing.  Please install a 32 bit version of Processing.
 
 
 Need more help loading a library into Process?  Try some other options from here:
