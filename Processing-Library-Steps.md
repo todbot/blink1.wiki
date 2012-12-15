@@ -1,6 +1,7 @@
 Greetings!  I hope you've got your blink(1) in the mail.  If you have not yet, but are excited about it, you may want to get go ahead and load the Processing Library. I have tested these steps for both Processing v 2.0b6 and v 1.5.1 and it works.
 
 Steps for Windows 7:
+
 0. Quit Processing if it's running
 
 1. Download zip bundle: http://thingm.com/blink1/downloads/blink1-java-processing-lib.zip 
