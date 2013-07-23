@@ -24,4 +24,4 @@ To set the color sequence to flash purple,white,purple,white, then wait 5 second
     % ./blink1-tool -m    0 --savergb 0x00,0x00,0x00,11
 
 
-NOTE: depending on which version of blink1-tool you have the "savergb" command might be named "savepattline". (e.g. use "./blink1-tool -m 3000 --savepattline 0x00,0x00,0x00,4")
+    NOTE: depending on which version of blink1-tool you have the "savergb" command might be named "savepattline". (e.g. use "./blink1-tool -m 3000 --savepattline 0x00,0x00,0x00,4")
