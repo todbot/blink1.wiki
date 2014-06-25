@@ -4,7 +4,7 @@ You can easily make blink(1) into a nightlight by plugging it into a standard US
 
 The default light sequence in blink(1) is white -> red -> green -> blue -> ... and you can change that.
 
-There are 12 slots in the light sequencer, numbered 0 to 11.  Each slot has an RGB color and a duration in milliseconds.  blink(1) plays all 12 slots in order, and then loops forever.
+There are 12 slots in the light sequencer, numbered 0 to 11. (In blink1mk2, there are more)  Each slot has an RGB color and a duration in milliseconds.  blink(1) plays all 12 slots in order, and then loops forever.
 
 Currently to do that you need to use the blink1-tool command-line program with the "savergb", "readrgb" and "play".
 
