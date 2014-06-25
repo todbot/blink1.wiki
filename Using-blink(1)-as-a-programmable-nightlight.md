@@ -10,20 +10,22 @@ Currently to do that you need to use the blink1-tool command-line program with t
 
 To set the color sequence to flash purple,white,purple,white, then wait 5 seconds and repeat, you could co:
 
-    % ./blink1-tool -m 1000 --savergb 0xff,0x00,0xff,0
-    % ./blink1-tool -m 1000 --savergb 0xff,0xff,0xff,1
-    % ./blink1-tool -m 1000 --savergb 0xff,0x00,0xff,2
-    % ./blink1-tool -m 1000 --savergb 0xff,0xff,0xff,3
-    % ./blink1-tool -m 1000 --savergb 0x00,0x00,0x00,4
-    % ./blink1-tool -m 5000 --savergb 0x00,0x00,0x00,5
-    % ./blink1-tool -m    0 --savergb 0x00,0x00,0x00,6
-    % ./blink1-tool -m    0 --savergb 0x00,0x00,0x00,7
-    % ./blink1-tool -m    0 --savergb 0x00,0x00,0x00,8
-    % ./blink1-tool -m    0 --savergb 0x00,0x00,0x00,9
-    % ./blink1-tool -m    0 --savergb 0x00,0x00,0x00,10
-    % ./blink1-tool -m    0 --savergb 0x00,0x00,0x00,11
+    % ./blink1-tool -m 1000 --rgb 0xff,0x00,0xff --setpattline 0
+    % ./blink1-tool -m 1000 --rgb 0xff,0xff,0xff --setpattline 1 
+    % ./blink1-tool -m 1000 --rgb 0xff,0x00,0xff --setpattline 2
+    % ./blink1-tool -m 1000 --rgb 0xff,0xff,0xff --setpattline 3
+    % ./blink1-tool -m 1000 --rgb 0x00,0x00,0x00 --setpattline 4
+    % ./blink1-tool -m 5000 --rgb 0x00,0x00,0x00 --setpattline 5
+    % ./blink1-tool -m    0 --rgb 0x00,0x00,0x00 --setpattline 6
+    % ./blink1-tool -m    0 --rgb 0x00,0x00,0x00 --setpattline 7
+    % ./blink1-tool -m    0 --rgb 0x00,0x00,0x00 --setpattline 8
+    % ./blink1-tool -m    0 --rgb 0x00,0x00,0x00 --setpattline 9
+    % ./blink1-tool -m    0 --rgb 0x00,0x00,0x00 --setpattline 10
+    % ./blink1-tool -m    0 --rgb 0x00,0x00,0x00 --setpattline 11
+    % ./blink1-tool --savepattern
 
+You can test out your pattern at any time by doing 
 
-NOTE: depending on which version of blink1-tool you have the "savergb" command might be named "savepattline". e.g. use instead:
+    % ./blink1-tool --play 1   # plays pattern
+    % ./blink1-tool --play 0   # stops pattern
 
-    ./blink1-tool -m 3000 --savepattline 0x00,0x00,0x00,4
