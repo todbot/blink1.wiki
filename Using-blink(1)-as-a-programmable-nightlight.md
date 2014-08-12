@@ -6,7 +6,7 @@ The default light sequence in blink(1) is white -> red -> green -> blue -> ... a
 
 There are 12 slots in the light sequencer, numbered 0 to 11. (In blink1mk2, there are more)  Each slot has an RGB color and a duration in milliseconds.  blink(1) plays all 12 slots in order, and then loops forever.
 
-Currently to do that you need to use the `blink1-tool` command-line program with the "savergb", "readrgb" and "play".
+Currently to do that you need to use the `blink1-tool` command-line program with the "setpattline", "getpattline", "savepattern" and "play" commands.  You can get `blink1-tool` in the "releases" page of this github (scroll down to find the latest release of it for your OS).
 
 To set the color sequence to flash purple,white,purple,white, then wait 5 seconds and repeat, type the following into a Terminal window (once you've downloaded `blink1-tool` for your OS):
 
